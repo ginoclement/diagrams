@@ -22,6 +22,7 @@ pair a **decision-tree flowchart** with a **comparison table**.
 
 **New here?** Start with the [Learning Path](LEARNING-PATH.md). See also the
 [Glossary](GLOSSARY.md), [Conventions](CONVENTIONS.md), [Deprecated & legacy](DEPRECATED.md),
+[History & timeline](HISTORY.md), [Vulnerabilities & implementation challenges](VULNERABILITIES.md),
 [Review status](STATUS.md), and [how to contribute](CONTRIBUTING.md).
 
 Each diagram README carries a **Status**: ✅ Current · 🟡 Legacy · ⛔ Deprecated · 🔵 Emerging.

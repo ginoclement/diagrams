@@ -63,6 +63,12 @@ each push and pull request (see `.github/workflows/validate.yml`). The generated
 (`README.md`, `STATUS.md`, `DEPRECATED.md`) are produced from frontmatter and Status lines —
 if you add a diagram, regenerate them or a maintainer will.
 
+`HISTORY.md` and `VULNERABILITIES.md` are generated from
+`website/static/timeline/history.json`, which also feeds
+the site's interactive Timeline page. To add an event, a retirement, or a family's pitfalls, edit
+the JSON (reference diagrams by folder path, e.g. `authentication/oidc/implicit`) and run
+`node website/scripts/gen-history.mjs`; the site build runs it too.
+
 ## Status & deprecation
 
 Use the badges defined in [`GLOSSARY.md`](GLOSSARY.md). A `⛔ Deprecated` diagram must include

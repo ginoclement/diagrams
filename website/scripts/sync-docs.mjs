@@ -12,7 +12,7 @@ const DOMAINS = [
   'workload-identity', 'platforms', 'infrastructure', 'threat-defense', 'reference',
 ];
 const ROOTDOCS = ['LEARNING-PATH.md', 'GLOSSARY.md', 'CONVENTIONS.md', 'CONTRIBUTING.md',
-  'DEPRECATED.md', 'STATUS.md', 'FUTURE.md', 'BACKLOG.md'];
+  'DEPRECATED.md', 'HISTORY.md', 'VULNERABILITIES.md', 'STATUS.md', 'FUTURE.md', 'BACKLOG.md'];
 
 rmSync(DOCS, { recursive: true, force: true });
 mkdirSync(DOCS, { recursive: true });
@@ -58,7 +58,9 @@ writeFileSync(join(DOCS, 'intro.md'),
   `walkthrough, and sanitized sample captures).\n\n` +
   `New here? Start with the [Learning Path](LEARNING-PATH), or go hands-on with the interactive ` +
   `[Training Path](pathname:///training/) (staged lessons + quizzes) and the ` +
-  `[Flow Explorer](pathname:///explorer/) (step through real flows). Browse everything from the ` +
+  `[Flow Explorer](pathname:///explorer/) (step through real flows). For where each mechanism came ` +
+  `from and why some were retired, see the interactive [Timeline](pathname:///timeline/), ` +
+  `[History](HISTORY), and [Vulnerabilities & Challenges](VULNERABILITIES). Browse everything from the ` +
   `sidebar; look up terms in the [Glossary](GLOSSARY).\n\n` +
   `**Domains:** ${DOMAINS.map(label).join(' · ')}.\n`);
 

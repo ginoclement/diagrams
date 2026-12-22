@@ -52,6 +52,7 @@ const config = {
           { to: '/GLOSSARY', label: 'Glossary', position: 'left' },
           { to: '/training/', label: 'Training', position: 'left' },
           { to: '/explorer/', label: 'Flow Explorer', position: 'left' },
+          { to: '/timeline/', label: 'Timeline', position: 'left' },
           { href: 'https://github.com/ginoclement/diagrams', label: 'GitHub', position: 'right' },
         ],
       },
