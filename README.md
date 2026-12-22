@@ -13,6 +13,9 @@ A holistic, cross-referenced library of security and identity flows drawn in
 of **every option** for authentication, authorization, identity lifecycle, and the
 surrounding infrastructure — including deprecated mechanisms, kept and clearly marked.
 
+**Browse it as a site:** [ginoclement.com/diagrams](https://ginoclement.com/diagrams/) — searchable,
+with a learning path and interactive explorer.
+
 Most flows are captured three ways — **sequence** (message exchange), **swimlane**
 (responsibilities per actor), and **flowchart** (decision and error logic). Decision guides
 pair a **decision-tree flowchart** with a **comparison table**.
@@ -25,18 +28,17 @@ Each diagram README carries a **Status**: ✅ Current · 🟡 Legacy · ⛔ Depr
 
 ## Domains
 
-| Domain | Focus | Diagrams |
-|---|---|---|
-| [authentication](authentication/) | How a principal proves identity — SAML, OIDC, Kerberos, tokenless, adaptive | 50 |
-| [authorization](authorization/) | Deciding what a principal may do — RBAC, ABAC, ReBAC, PBAC, XACML | 8 |
-| [identity-lifecycle](identity-lifecycle/) | Managing identities over time — JML, enrollment, passwords, directory sync | 25 |
-| [privileged-access](privileged-access/) | PAM/PIM — vaulting, JIT elevation, break-glass, bastion | 6 |
-| [workload-identity](workload-identity/) | Non-human / workload identity — SPIFFE, federation, k8s tokens | 6 |
-| [platforms](platforms/) | Vendor & cloud implementations — Entra/AWS/GCP, Okta/Auth0/ForgeRock/PocketID | 35 |
-| [infrastructure](infrastructure/) | Supporting systems — reference architecture, network security, CI/CD | 23 |
-| [threat-defense](threat-defense/) | Attack-and-defense pairs mapped to the flows they abuse | 8 |
-| [reference](reference/) | Cross-cutting reference — personas and decision guides | 13 |
-| | **Total** | **174** |
+| Domain | Focus |
+|---|---|
+| [authentication](authentication/) | How a principal proves identity — SAML, OIDC, Kerberos, tokenless, adaptive |
+| [authorization](authorization/) | Deciding what a principal may do — RBAC, ABAC, ReBAC, PBAC, XACML |
+| [identity-lifecycle](identity-lifecycle/) | Managing identities over time — JML, enrollment, passwords, directory sync |
+| [privileged-access](privileged-access/) | PAM/PIM — vaulting, JIT elevation, break-glass, bastion |
+| [workload-identity](workload-identity/) | Non-human / workload identity — SPIFFE, federation, k8s tokens |
+| [platforms](platforms/) | Vendor & cloud implementations — Entra/AWS/GCP, Okta/Auth0/ForgeRock/PocketID |
+| [infrastructure](infrastructure/) | Supporting systems — reference architecture, network security, CI/CD |
+| [threat-defense](threat-defense/) | Attack-and-defense pairs mapped to the flows they abuse |
+| [reference](reference/) | Cross-cutting reference — personas and decision guides |
 
 ## Index
 
