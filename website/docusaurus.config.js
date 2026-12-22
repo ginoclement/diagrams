@@ -50,14 +50,19 @@ const config = {
           { type: 'docSidebar', sidebarId: 'main', position: 'left', label: 'Browse' },
           { to: '/LEARNING-PATH', label: 'Learning Path', position: 'left' },
           { to: '/GLOSSARY', label: 'Glossary', position: 'left' },
-          { to: '/training/', label: 'Training', position: 'left' },
-          { to: '/explorer/', label: 'Flow Explorer', position: 'left' },
-          { to: '/timeline/', label: 'Timeline', position: 'left' },
+          { href: 'pathname:///training/', target: '_self', label: 'Training', position: 'left' },
+          { href: 'pathname:///explorer/', target: '_self', label: 'Flow Explorer', position: 'left' },
+          { href: 'pathname:///timeline/', target: '_self', label: 'Timeline', position: 'left' },
+          { href: 'https://ginoclement.com', label: 'ginoclement.com', position: 'right', target: '_self' },
           { href: 'https://github.com/ginoclement/diagrams', label: 'GitHub', position: 'right' },
         ],
       },
       footer: {
         style: 'dark',
+        links: [
+          { label: '← ginoclement.com', href: 'https://ginoclement.com', target: '_self' },
+          { label: 'GitHub', href: 'https://github.com/ginoclement/diagrams' },
+        ],
         copyright: 'Security & Identity Diagram Repository',
       },
       mermaid: {
