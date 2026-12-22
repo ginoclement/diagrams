@@ -6,7 +6,7 @@
 const config = {
   title: 'Security & Identity Diagrams',
   tagline: 'A catalog of authentication, authorization, and identity flows',
-  url: 'https://ginoclement.github.io',
+  url: 'https://ginoclement.com',
   baseUrl: '/diagrams/',
   organizationName: 'ginoclement',
   projectName: 'diagrams',
