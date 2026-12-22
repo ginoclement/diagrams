@@ -2,7 +2,7 @@ name: Deploy site
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -33,6 +33,9 @@ jobs:
           path: website/build
 
   deploy:
+    # Only the repository's default branch may deploy (the github-pages environment
+    # restricts deployment branches), so main and master can coexist during the rename.
+    if: github.ref_name == github.event.repository.default_branch
     needs: build
     runs-on: ubuntu-latest
     environment:
